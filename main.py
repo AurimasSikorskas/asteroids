@@ -54,7 +54,7 @@ def main():
                 if item.collides_with(shot):
                     log_event("asteroid_shot")
                     shot.kill()
-                    item.kill()
+                    item.split()
 
         pygame.display.flip()
         dt = clock.tick(60)/1000
